@@ -1,0 +1,23 @@
+{
+  "model_name": "Random Forest",
+  "features": [
+    "GDP_Per_Capita",
+    "Life_Expectancy",
+    "Infant_Mortality_Rate",
+    "Health_Expenditure_Capita",
+    "Edu_Expenditure",
+    "Primary_Enrollment_Rate",
+    "Secondary_Enrollment_Rate",
+    "Urbanization_Rate",
+    "Unemployment_Rate",
+    "PASEC_Score",
+    "HCI_Lag_1"
+  ],
+  "train_r2": 0.9847756829672184,
+  "test_r2": 0.9393060406913598,
+  "test_rmse": 0.0184000991427806,
+  "test_mae": 0.015624291944406503,
+  "n_samples_train": 136,
+  "n_samples_test": 34,
+  "n_features": 11
+}

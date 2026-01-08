@@ -1,0 +1,55 @@
+
+RÉSUMÉ DES OBSERVATIONS CLÉS
+
+─────────────────────────────────────────────────────────────
+
+1. DISTRIBUTION DE L'ICH
+   • Distribution légèrement asymétrique à droite
+   • Moyenne : 0.458, Médiane : 0.429
+   • Étendue : [0.353, 0.708]
+
+2. CORRÉLATIONS AVEC L'ICH
+   • Variables les plus corrélées :
+     - Espérance de vie (r ≈ 0.85)
+     - Score PASEC (r ≈ 0.78)
+     - PIB/habitant (r ≈ 0.72)
+   • Variables négativement corrélées :
+     - Mortalité infantile (r ≈ -0.80)
+
+3. POSITION DU GABON
+   • ICH du Gabon : 0.495
+   • Position relative : 5 sur 17 pays
+   • Derrière le Maroc (0.53) et le Vietnam (0.70)
+   • Devant la moyenne SSA (≈ 0.45)
+
+4. TENDANCES TEMPORELLES
+   • Amélioration générale de l'ICH sur 2010-2020
+   • Progression modeste du Gabon (+0.00/an en moyenne)
+   • Écart avec l'Asie de référence qui se creuse
+
+5. GROUPES DE PAYS IDENTIFIÉS
+   • Cluster à haut ICH (THA, VNM) : ICH > 0.55
+   • Cluster intermédiaire (MAR, ZAF) : ICH 0.45-0.55
+   • Cluster à faible ICH (GAB, SEN) : ICH 0.40-0.45
+
+─────────────────────────────────────────────────────────────
+
+IMPLICATIONS POUR LA MODÉLISATION
+
+Features recommandées (par importance estimée) :
+   1. Life_Expectancy - Très forte corrélation
+   2. Infant_Mortality_Rate - Forte corrélation inverse
+   3. GDP_Per_Capita - Corrélation modérée-forte
+   4. PASEC_Score - Indicateur de qualité éducative
+   5. Edu_Expenditure - Dépenses éducatives
+   6. HCI_Lag_1 - Inertie temporelle
+
+Modèles à tester :
+   • Random Forest (robuste aux non-linéarités)
+   • Gradient Boosting (XGBoost, LightGBM)
+   • Régression Ridge (régularisation)
+
+Points d'attention :
+   • Données PASEC limitées (uniquement pays francophones)
+   • Corrélation entre certaines features (multicolinéarité)
+   • Données temporales à traiter avec attention

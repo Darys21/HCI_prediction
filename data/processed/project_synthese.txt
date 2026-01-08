@@ -1,0 +1,52 @@
+
+═══════════════════════════════════════════════════════════════
+                    RÉSULTATS FINAUX DU PROJET
+═══════════════════════════════════════════════════════════════
+
+1. MODÈLE DE PRÉDICTION
+   ─────────────────────────────────────────────────────────────
+   Algorithme utilisé : Random Forest
+   Performance (R² test) : 0.9393
+   Performance (RMSE test) : 0.0184
+   Features utilisées : 11
+
+2. POSITION DU GABON
+   ─────────────────────────────────────────────────────────────
+   ICH actuel (estimé) : 0.495
+   Position relative : Milieu de tableau parmi les pays comparables
+   Écart avec le Vietnam : 0.175 points
+   Écart avec la moyenne SSA : 0.037 points
+
+3. PROJECTIONS 2030
+   ─────────────────────────────────────────────────────────────
+   Scénario tendanciel : 0.493
+   Scénario optimiste : 0.499
+   Scénario pessimiste : 0.458
+
+4. FACTEURS CLÉS D'AMÉLIORATION
+   ─────────────────────────────────────────────────────────────
+   Variables avec la plus forte élasticité :
+     • Life_Expectancy: élasticité = 0.2812
+     • Health_Expenditure_Capita: élasticité = 0.1842
+     • PASEC_Score: élasticité = 0.0220
+
+5. RECOMMANDATIONS DE POLITIQUE PUBLIQUE
+   ─────────────────────────────────────────────────────────────
+
+   Priorité 1 : Améliorer la santé infantile
+   - Réduction de la mortalité infantile
+   - Programmes de nutrition maternelle et infantile
+
+   Priorité 2 : Augmenter la qualité de l'éducation
+   - Formation des enseignants
+   - Amélioration des infrastructures scolaires
+   - Utilisation des scores PASEC pour le suivi
+
+   Priorité 3 : Investissements ciblés
+   - Dépenses d'éducation vers 7-8% du PIB
+   - Dépenses de santé par habitant vers 300-400$
+
+═══════════════════════════════════════════════════════════════
+L'interface Gradio permet de simuler ces scénarios de manière 
+interactive pour aider à la décision politique.
+═══════════════════════════════════════════════════════════════
